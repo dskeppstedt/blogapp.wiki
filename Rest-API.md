@@ -20,10 +20,17 @@ data:[
 **Parameters:**
 * count = number of posts returned. Default 100
 
-**Errors**
-500: Default server error. Something is broken.
-400: Malformed request body. Something is wrong with supplied JSON.
-406: Accept headers are not application/json
+**Successful response code:**
+* 200: All is well.
+
+**Error codes:**
+* 500: Default server error. Something is broken.
+* 400: Malformed request body. Something is wrong with supplied JSON.
+* 406: Accept headers are not application/json
+
+
+***
+
 
 
 
