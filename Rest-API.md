@@ -11,9 +11,25 @@ By default **100 posts** are returned.
 Example response:
 ```
 {
-data:[
-...
-]
+  "data": [
+    {
+      "id": 1,
+      "title": "Hello",
+      "Body": "What ",
+      "author": "Jane Doe",
+      "created_at": "2016-01-05T22:58:07.546469Z",
+      "updated_at": "2016-01-05T22:58:07.546469Z"
+    },
+    {
+      "id": 34,
+      "title": "World",
+      "Body": "World is not enough",
+      "author": "Joe Doe",
+      "created_at": "2016-01-06T12:42:16.647475Z",
+      "updated_at": "2016-01-06T12:42:16.647475Z"
+    }
+  ]
+}
 }
 ```
 
